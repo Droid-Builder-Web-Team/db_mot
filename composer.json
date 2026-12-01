@@ -17,7 +17,7 @@
         "php": "^7.2.5|^8.0",
         "barryvdh/laravel-dompdf": "^2",
         "barryvdh/laravel-snappy": "^1",
-        "codegreencreative/laravel-samlidp": "=5.2.11",
+        "codegreencreative/laravel-samlidp": "=5.4.0",
         "coreui/coreui": "^3.2",
         "dialect/laravel-gdpr-compliance": "^1.4",
         "dompdf/dompdf": "^2",

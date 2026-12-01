@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "dad672d9880e3e528d14dff17e76a2b3",
+    "content-hash": "091f004ee0bec1d35dbc3a3436c8d964",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -497,23 +497,23 @@
         },
         {
             "name": "codegreencreative/laravel-samlidp",
-            "version": "v5.2.11",
+            "version": "v5.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codegreencreative/laravel-samlidp.git",
-                "reference": "77a03b0093305b2772e46260bd0b3bef6fc8ac7d"
+                "reference": "f48a0ca9868ef7d8c2d8e996b6fb4ac03488dcf8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codegreencreative/laravel-samlidp/zipball/77a03b0093305b2772e46260bd0b3bef6fc8ac7d",
-                "reference": "77a03b0093305b2772e46260bd0b3bef6fc8ac7d",
+                "url": "https://api.github.com/repos/codegreencreative/laravel-samlidp/zipball/f48a0ca9868ef7d8c2d8e996b6fb4ac03488dcf8",
+                "reference": "f48a0ca9868ef7d8c2d8e996b6fb4ac03488dcf8",
                 "shasum": ""
             },
             "require": {
                 "ext-zlib": "*",
-                "illuminate/routing": "^7.0|^8.0|^9.0|^10.0|^11.0",
-                "illuminate/support": "^7.0|^8.0|^9.0|^10.0|^11.0",
-                "laravel/framework": "^7.0|^8.0|^9.0|^10.0|^11.0",
+                "illuminate/routing": "^7.0|^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
+                "illuminate/support": "^7.0|^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
+                "laravel/framework": "^7.0|^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
                 "litesaml/lightsaml": "^4.0",
                 "php": "^7.2.5|^8.0"
             },
@@ -549,9 +549,9 @@
             ],
             "support": {
                 "issues": "https://github.com/codegreencreative/laravel-samlidp/issues",
-                "source": "https://github.com/codegreencreative/laravel-samlidp/tree/v5.2.11"
+                "source": "https://github.com/codegreencreative/laravel-samlidp/tree/v5.4.0"
             },
-            "time": "2024-11-14T16:16:31+00:00"
+            "time": "2026-02-23T14:43:59+00:00"
         },
         {
             "name": "composer/pcre",
