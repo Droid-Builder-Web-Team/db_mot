@@ -50,6 +50,7 @@ jobs:
           DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
           DEPLOY_PORT: ${{ secrets.DEPLOY_PORT || '22' }}
           DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          DEPLOY_COMPOSER_BIN: ${{ secrets.DEPLOY_COMPOSER_BIN || vars.DEPLOY_COMPOSER_BIN || '' }}
         run: |
           set -euo pipefail
 
@@ -73,11 +74,38 @@ jobs:
             -o BatchMode=yes \
             -o ConnectTimeout=15 \
             "${DEPLOY_USER}@${DEPLOY_HOST}" \
-            bash -s -- "$DEPLOY_PATH" <<'EOF'
+            bash -l -s -- "$DEPLOY_PATH" "$DEPLOY_COMPOSER_BIN" <<'EOF'
           set -euo pipefail
 
           DEPLOY_PATH="$1"
+          COMPOSER_CMD="${2:-}"
+          export PATH="$HOME/bin:$HOME/.local/bin:/usr/local/bin:/opt/cpanel/composer/bin:$PATH"
+
           cd "$DEPLOY_PATH"
+
+          if [ -z "$COMPOSER_CMD" ]; then
+            if command -v composer >/dev/null 2>&1; then
+              COMPOSER_CMD="$(command -v composer)"
+            else
+              for candidate in \
+                /opt/cpanel/composer/bin/composer \
+                /usr/local/bin/composer \
+                /usr/bin/composer \
+                "$HOME/bin/composer" \
+                "$HOME/composer.phar" \
+                "$DEPLOY_PATH/composer.phar"; do
+                if [ -f "$candidate" ]; then
+                  COMPOSER_CMD="$candidate"
+                  break
+                fi
+              done
+            fi
+          fi
+
+          if [ -z "$COMPOSER_CMD" ]; then
+            echo "ERROR: composer not found in PATH ($PATH) or standard locations. Set DEPLOY_COMPOSER_BIN secret/variable." >&2
+            exit 1
+          fi
 
           php artisan down --retry=60 || true
           trap 'php artisan up || true' EXIT
@@ -85,7 +113,11 @@ jobs:
           git fetch origin main
           git reset --hard origin/main
 
-          composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader
+          if [[ "$COMPOSER_CMD" == *.phar ]]; then
+            php "$COMPOSER_CMD" install --no-dev --prefer-dist --no-interaction --optimize-autoloader
+          else
+            "$COMPOSER_CMD" install --no-dev --prefer-dist --no-interaction --optimize-autoloader
+          fi
           php artisan migrate --force
           php artisan optimize:clear
           php artisan view:cache
