@@ -1,6 +1,6 @@
 # DroidBuilder Portal
 
-[![Lint Code Base](https://github.com/Droid-Builder-Web-Team/db_mot/actions/workflows/linter.yml/badge.svg)](https://github.com/Droid-Builder-Web-Team/db_mot/actions/workflows/linter.yml)
+[![CI](https://github.com/Droid-Builder-Web-Team/db_mot/actions/workflows/ci.yml/badge.svg)](https://github.com/Droid-Builder-Web-Team/db_mot/actions/workflows/ci.yml)
 
 ### Welcome to the DroidBuilders Portal system
 

@@ -1,9 +1,15 @@
 {
-    "/js/app.js": "/js/app.js?id=b579db23793857e10d32",
-    "/css/app.css": "/css/app.css?id=a73959f7c7b4e4d99a3a",
-    "/css/partsrun.css": "/css/partsrun.css?id=fad32cf990f3c619fa7e",
-    "/css/sidebar.css": "/css/sidebar.css?id=023c67ae25f8fa866b27",
-    "/css/cards.css": "/css/cards.css?id=c7db49cb6689839b84e6",
-    "/css/buttons.css": "/css/buttons.css?id=d0bd681e527f45afbef4",
-    "/css/select2.css": "/css/select2.css?id=9ac5e43412677f3ac68d"
+    "/js/app.js": "/js/app.js?id=42cf8a061f01a7701ea40b44f56503fa",
+    "/css/app.css": "/css/app.css?id=aa0e37e3c592fc2a2ce80009ce45de9e",
+    "/fonts/vendor/@fortawesome/fontawesome-free/webfa-regular-400.woff2?47074dec01b64a5db2c40a28eb2ff267": "/fonts/vendor/@fortawesome/fontawesome-free/webfa-regular-400.woff2?47074dec01b64a5db2c40a28eb2ff267?id=e0d2923e861cb6720d9aa02433644578",
+    "/fonts/vendor/@fortawesome/fontawesome-free/webfa-regular-400.ttf?625dca125b58060788da05a5cf42c30c": "/fonts/vendor/@fortawesome/fontawesome-free/webfa-regular-400.ttf?625dca125b58060788da05a5cf42c30c?id=69ecc0f5d7d56f7a72474da8d50ffac1",
+    "/fonts/vendor/@fortawesome/fontawesome-free/webfa-solid-900.woff2?64d495f582d4a1590a6c9eda3f2e9d2d": "/fonts/vendor/@fortawesome/fontawesome-free/webfa-solid-900.woff2?64d495f582d4a1590a6c9eda3f2e9d2d?id=4dc0559754cfbb32af44fd8d1f31f599",
+    "/fonts/vendor/@fortawesome/fontawesome-free/webfa-solid-900.ttf?422cfe2813b03d900c10310a4b384100": "/fonts/vendor/@fortawesome/fontawesome-free/webfa-solid-900.ttf?422cfe2813b03d900c10310a4b384100?id=acb2650bfb8cfc1c9a4b30c8d73dba7a",
+    "/fonts/vendor/@fortawesome/fontawesome-free/webfa-brands-400.woff2?a914b121110f8b6e01c9d3f3b085b2e7": "/fonts/vendor/@fortawesome/fontawesome-free/webfa-brands-400.woff2?a914b121110f8b6e01c9d3f3b085b2e7?id=de432d58cf61dc5838aad876867d441f",
+    "/fonts/vendor/@fortawesome/fontawesome-free/webfa-brands-400.ttf?aff1938a5c48584fa92bb65f40ac5f53": "/fonts/vendor/@fortawesome/fontawesome-free/webfa-brands-400.ttf?aff1938a5c48584fa92bb65f40ac5f53?id=4f2959c72d9818008ed9b5b7b1177278",
+    "/css/partsrun.css": "/css/partsrun.css?id=fad32cf990f3c619fa7e9dcea0dab556",
+    "/css/sidebar.css": "/css/sidebar.css?id=023c67ae25f8fa866b27a00d74e5c67d",
+    "/css/cards.css": "/css/cards.css?id=0dcdc205d61fb827d7047e4ac4817075",
+    "/css/buttons.css": "/css/buttons.css?id=d0bd681e527f45afbef4e8a72ab267f5",
+    "/css/select2.css": "/css/select2.css?id=9ac5e43412677f3ac68d89f871fbb315"
 }

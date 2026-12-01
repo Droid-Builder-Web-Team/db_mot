@@ -19,7 +19,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Facades\Response;
 use CountryState;
-use PDF;
+use Barryvdh\DomPDF\Facade\Pdf;
 
 /**
  * User Controller
@@ -244,7 +244,7 @@ class UserController extends Controller
     public function downloadPDF($id)
     {
         $user = User::find($id);
-        $pdf = PDF::loadView('user.cover', compact('user'));
+        $pdf = Pdf::loadView('user.cover', compact('user'));
 
         //$imageFile = public_path('/img/dbbg.jpg');
         //imagesize($imageFile, $width, $height);
