@@ -76,6 +76,12 @@
         "optimize-autoloader": true,
         "preferred-install": "dist",
         "sort-packages": true,
+        "platform": {
+            "php": "8.3.0"
+        },
+        "audit": {
+            "block-insecure": false
+        },
         "allow-plugins": {
             "composer/package-versions-deprecated": true
         }
