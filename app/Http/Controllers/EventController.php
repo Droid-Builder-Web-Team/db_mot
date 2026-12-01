@@ -87,9 +87,13 @@ class EventController extends Controller
         $calevents = [];
 
         foreach ($events as $event) {
-            $title = $event->name . ' - ('
-                . $event->location->name . ' - '
-                . $event->location->town . ')';
+            $locationLabel = $this->formatLocationParts(
+                [$event->location?->name, $event->location?->town],
+                ' - '
+            );
+            $title = $locationLabel !== ''
+                ? $event->name . ' - (' . $locationLabel . ')'
+                : $event->name;
             $background = "lightgrey";
             if (Auth()->user()->event($event->id)) {
                 $background = "green";
@@ -372,8 +376,15 @@ class EventController extends Controller
                 $date,
                 true
             )
-                ->description($event->description)
-                ->address($event->location->name . ',' . $event->location->postcode);
+                ->description($event->description);
+
+            $address = $this->formatLocationParts(
+                [$event->location?->name, $event->location?->postcode],
+                ','
+            );
+            if ($address !== '') {
+                $link->address($address);
+            }
 
             return view('event.show', compact('event', 'link', 'contacts'));
         }
@@ -454,17 +465,26 @@ class EventController extends Controller
     public function map()
     {
         $key = config('gmap.google_api_key');
-        $events = Event::whereDate('date', '>=', Carbon::today())->get();
+        $events = Event::with('location')
+            ->whereDate('date', '>=', Carbon::today())
+            ->get();
 
         $eventlist = [];
         $index = 0;
         foreach ($events as $event) {
+            if ($event->location === null) {
+                continue;
+            }
+            $locationLabel = $this->formatLocationParts(
+                [$event->location->name, $event->location->town],
+                ' - '
+            );
             $entry = array();
             $entry['id'] = $index;
             $entry['uid'] = $event->id;
-            $entry['title'] = $event->name . ' - ('
-                . $event->location->name . ' - '
-                . $event->location->town . ')';
+            $entry['title'] = $locationLabel !== ''
+                ? $event->name . ' - (' . $locationLabel . ')'
+                : $event->name;
             $entry['url'] = "<a href=" . route(
                 'event.show',
                 ['event' => $event->id]
@@ -480,5 +500,26 @@ class EventController extends Controller
         }
 
         return view('event.map', compact('eventlist'));
+    }
+
+    /**
+     * Join non-empty location fields safely.
+     *
+     * @param array  $parts     Location field values
+     * @param string $separator Separator string
+     *
+     * @return string
+     */
+    private function formatLocationParts(array $parts, string $separator): string
+    {
+        return implode(
+            $separator,
+            array_filter(
+                $parts,
+                function ($value) {
+                    return $value !== null && $value !== '';
+                }
+            )
+        );
     }
 }

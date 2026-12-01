@@ -147,7 +147,7 @@
               </div>
             @endif
             <div>
-              @if($event->location->name == "No Location")
+              @if(!$event->location || $event->location->name == "No Location")
                 <!-- No Location -->
               @elseif ($event->location->name == "Online")
                 @if($event->url != "")
@@ -155,7 +155,7 @@
                     parse_str(parse_url($event->url, PHP_URL_QUERY), $args);
                   @endphp
                   <iframe id="ytplayer" type="text/html" width="250" height="200"
-                    src="https://www.youtube.com/embed/{{ $args['v'] }}?autoplay=0&origin=https://portal.droidbuilders.uk"
+                    src="https://www.youtube.com/embed/{{ $args['v'] ?? '' }}?autoplay=0&origin=https://portal.droidbuilders.uk"
                     frameborder="0"></iframe>
                 @else
                   <iframe src="https://www.youtube.com/embed/?listType=user_uploads&list=DroidbuildersUK" width="250"
@@ -169,20 +169,22 @@
                   </iframe>
                 </div>
               @endif
-              <br>
-              <span class="float-right">
-                <a class="btn-sm btn-link"
-                  href="{{ route('location.show', $event->location->id)}}">{{ $event->location->name}}</a>
+              @if($event->location)
+                <br>
+                <span class="float-right">
+                  <a class="btn-sm btn-link"
+                    href="{{ route('location.show', $event->location->id)}}">{{ $event->location->name}}</a>
 
-                @for ($i = 0; $i < 5; $i++)
-                  @if ($i < $event->location->averageRating(\App\User::class))
-                    <i class="fas fa-star"></i>
-                  @else
-                    <i class="far fa-star"></i>
-                  @endif
-                @endfor
-                ( {{ $event->location->usersRated() }} ratings )
-              </span>
+                  @for ($i = 0; $i < 5; $i++)
+                    @if ($i < $event->location->averageRating(\App\User::class))
+                      <i class="fas fa-star"></i>
+                    @else
+                      <i class="far fa-star"></i>
+                    @endif
+                  @endfor
+                  ( {{ $event->location->usersRated() }} ratings )
+                </span>
+              @endif
             </div>
           </div>
         </div>

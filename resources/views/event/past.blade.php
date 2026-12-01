@@ -21,7 +21,13 @@
 			<tr>
 				<td>{{ Carbon\Carbon::parse($event->date)->isoFormat(Auth::user()->settings()->get('date_format')) }}</td>
 				<td><a href="{{ route('event.show', $event->id) }}">{{ $event->name }}<a/></td>
-				<td><a class="btn-sm btn-link" href="{{ route('location.show', $event->location->id) }}">{{ $event->location->name }}</a></td>
+				<td>
+					@if($event->location)
+						<a class="btn-sm btn-link" href="{{ route('location.show', $event->location->id) }}">{{ $event->location->name }}</a>
+					@else
+						No Location
+					@endif
+				</td>
 				<td>
 					@if($event->charity_raised > 0)
 						£{{ $event->charity_raised }}
