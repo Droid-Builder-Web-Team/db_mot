@@ -114,7 +114,7 @@ jobs:
             const fs = require("fs");
             const manifest = JSON.parse(fs.readFileSync("public/mix-manifest.json", "utf8"));
             for (const asset of Object.keys(manifest)) {
-              const filePath = "public" + asset;
+              const filePath = "public" + asset.split("?")[0];
               const stat = fs.statSync(filePath);
               if (stat.size === 0) {
                 throw new Error("Empty built asset: " + filePath);
