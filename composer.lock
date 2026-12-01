@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "dad672d9880e3e528d14dff17e76a2b3",
+    "content-hash": "148f68af88be22a37398f95cb68e138c",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -497,23 +497,23 @@
         },
         {
             "name": "codegreencreative/laravel-samlidp",
-            "version": "v5.2.11",
+            "version": "v5.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codegreencreative/laravel-samlidp.git",
-                "reference": "77a03b0093305b2772e46260bd0b3bef6fc8ac7d"
+                "reference": "f48a0ca9868ef7d8c2d8e996b6fb4ac03488dcf8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codegreencreative/laravel-samlidp/zipball/77a03b0093305b2772e46260bd0b3bef6fc8ac7d",
-                "reference": "77a03b0093305b2772e46260bd0b3bef6fc8ac7d",
+                "url": "https://api.github.com/repos/codegreencreative/laravel-samlidp/zipball/f48a0ca9868ef7d8c2d8e996b6fb4ac03488dcf8",
+                "reference": "f48a0ca9868ef7d8c2d8e996b6fb4ac03488dcf8",
                 "shasum": ""
             },
             "require": {
                 "ext-zlib": "*",
-                "illuminate/routing": "^7.0|^8.0|^9.0|^10.0|^11.0",
-                "illuminate/support": "^7.0|^8.0|^9.0|^10.0|^11.0",
-                "laravel/framework": "^7.0|^8.0|^9.0|^10.0|^11.0",
+                "illuminate/routing": "^7.0|^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
+                "illuminate/support": "^7.0|^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
+                "laravel/framework": "^7.0|^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
                 "litesaml/lightsaml": "^4.0",
                 "php": "^7.2.5|^8.0"
             },
@@ -549,9 +549,9 @@
             ],
             "support": {
                 "issues": "https://github.com/codegreencreative/laravel-samlidp/issues",
-                "source": "https://github.com/codegreencreative/laravel-samlidp/tree/v5.2.11"
+                "source": "https://github.com/codegreencreative/laravel-samlidp/tree/v5.4.0"
             },
-            "time": "2024-11-14T16:16:31+00:00"
+            "time": "2026-02-23T14:43:59+00:00"
         },
         {
             "name": "composer/pcre",
@@ -708,16 +708,16 @@
         },
         {
             "name": "coreui/coreui",
-            "version": "v3.4.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/coreui/coreui.git",
-                "reference": "1b50b82fca73549813fb448f32bff7bb4178fc2f"
+                "reference": "406b2fa55b4e5b36289ca4ff802d132c31cb41d3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/coreui/coreui/zipball/1b50b82fca73549813fb448f32bff7bb4178fc2f",
-                "reference": "1b50b82fca73549813fb448f32bff7bb4178fc2f",
+                "url": "https://api.github.com/repos/coreui/coreui/zipball/406b2fa55b4e5b36289ca4ff802d132c31cb41d3",
+                "reference": "406b2fa55b4e5b36289ca4ff802d132c31cb41d3",
                 "shasum": ""
             },
             "type": "library",
@@ -725,7 +725,13 @@
             "license": [
                 "MIT"
             ],
-            "description": "Open Source UI Kit built on top of Bootstrap 4.",
+            "authors": [
+                {
+                    "name": "The CoreUI Team",
+                    "homepage": "https://github.com/orgs/coreui/people"
+                }
+            ],
+            "description": "The most popular front-end framework for developing responsive, mobile-first projects on the web rewritten and maintain by the CoreUI Team",
             "homepage": "https://coreui.io/",
             "keywords": [
                 "JS",
@@ -739,7 +745,7 @@
             ],
             "support": {
                 "issues": "https://github.com/coreui/coreui/issues",
-                "source": "https://github.com/coreui/coreui/tree/v3.4.0"
+                "source": "https://github.com/coreui/coreui/tree/v5.10.0"
             },
             "funding": [
                 {
@@ -751,7 +757,7 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2020-11-23T09:43:16+00:00"
+            "time": "2026-11-23T16:31:26+00:00"
         },
         {
             "name": "dasprid/enum",
@@ -1597,16 +1603,16 @@
         },
         {
             "name": "fortawesome/font-awesome",
-            "version": "5.15.4",
+            "version": "7.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/FortAwesome/Font-Awesome.git",
-                "reference": "7d3d774145ac38663f6d1effc6def0334b68ab7e"
+                "reference": "14c65a3747d0f3b751f15831fc719236aea8729d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/FortAwesome/Font-Awesome/zipball/7d3d774145ac38663f6d1effc6def0334b68ab7e",
-                "reference": "7d3d774145ac38663f6d1effc6def0334b68ab7e",
+                "url": "https://api.github.com/repos/FortAwesome/Font-Awesome/zipball/14c65a3747d0f3b751f15831fc719236aea8729d",
+                "reference": "14c65a3747d0f3b751f15831fc719236aea8729d",
                 "shasum": ""
             },
             "type": "library",
@@ -1618,32 +1624,8 @@
             ],
             "authors": [
                 {
-                    "name": "Travis Chase",
-                    "homepage": "http://twitter.com/supercodepoet"
-                },
-                {
-                    "name": "Dave Gandy",
-                    "homepage": "http://twitter.com/davegandy"
-                },
-                {
-                    "name": "Rob Madole",
-                    "homepage": "http://twitter.com/robmadole"
-                },
-                {
-                    "name": "Jory Raphael",
-                    "homepage": "http://twitter.com/sensibleworld"
-                },
-                {
-                    "name": "Geremia Taglialatela",
-                    "homepage": "http://twitter.com/gtagliala"
-                },
-                {
-                    "name": "Brian Talbot",
-                    "homepage": "http://twitter.com/talbs"
-                },
-                {
-                    "name": "Mike Wilkerson",
-                    "homepage": "http://twitter.com/mw77"
+                    "name": "The Font Awesome Team",
+                    "homepage": "https://github.com/orgs/FortAwesome/people"
                 }
             ],
             "description": "The iconic font, CSS, and SVG framework",
@@ -1657,12 +1639,12 @@
                 "svg"
             ],
             "support": {
-                "docs": "http://fontawesome.com/how-to-use",
+                "docs": "http://fontawesome.com/docs",
                 "email": "hello@fontawesome.com",
                 "issues": "https://github.com/FortAwesome/Font-Awesome/issues",
                 "source": "https://github.com/FortAwesome/Font-Awesome"
             },
-            "time": "2021-08-04T19:09:22+00:00"
+            "time": "2026-07-15T18:09:30+00:00"
         },
         {
             "name": "fruitcake/php-cors",
@@ -2519,50 +2501,31 @@
             "time": "2018-01-15T06:57:33+00:00"
         },
         {
-            "name": "intervention/image",
-            "version": "2.7.2",
+            "name": "intervention/gif",
+            "version": "5.0.2",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Intervention/image.git",
-                "reference": "04be355f8d6734c826045d02a1079ad658322dad"
+                "url": "https://github.com/Intervention/gif.git",
+                "reference": "1a7ff8a0784a32d97f9374fbe625ea5db5f8ef12"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Intervention/image/zipball/04be355f8d6734c826045d02a1079ad658322dad",
-                "reference": "04be355f8d6734c826045d02a1079ad658322dad",
+                "url": "https://api.github.com/repos/Intervention/gif/zipball/1a7ff8a0784a32d97f9374fbe625ea5db5f8ef12",
+                "reference": "1a7ff8a0784a32d97f9374fbe625ea5db5f8ef12",
                 "shasum": ""
             },
             "require": {
-                "ext-fileinfo": "*",
-                "guzzlehttp/psr7": "~1.1 || ^2.0",
-                "php": ">=5.4.0"
+                "php": "^8.3"
             },
             "require-dev": {
-                "mockery/mockery": "~0.9.2",
-                "phpunit/phpunit": "^4.8 || ^5.7 || ^7.5.15"
-            },
-            "suggest": {
-                "ext-gd": "to use GD library based image processing.",
-                "ext-imagick": "to use Imagick based image processing.",
-                "intervention/imagecache": "Caching extension for the Intervention Image library"
+                "intervention/coding-standard": "^1",
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^12.0"
             },
             "type": "library",
-            "extra": {
-                "laravel": {
-                    "aliases": {
-                        "Image": "Intervention\\Image\\Facades\\Image"
-                    },
-                    "providers": [
-                        "Intervention\\Image\\ImageServiceProvider"
-                    ]
-                },
-                "branch-alias": {
-                    "dev-master": "2.4-dev"
-                }
-            },
             "autoload": {
                 "psr-4": {
-                    "Intervention\\Image\\": "src/Intervention/Image"
+                    "Intervention\\Gif\\": "src"
                 }
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -2576,19 +2539,17 @@
                     "homepage": "https://intervention.io/"
                 }
             ],
-            "description": "Image handling and manipulation library with support for Laravel integration",
-            "homepage": "http://image.intervention.io/",
+            "description": "PHP GIF Encoder/Decoder",
+            "homepage": "https://github.com/intervention/gif",
             "keywords": [
+                "animation",
                 "gd",
-                "image",
-                "imagick",
-                "laravel",
-                "thumbnail",
-                "watermark"
+                "gif",
+                "image"
             ],
             "support": {
-                "issues": "https://github.com/Intervention/image/issues",
-                "source": "https://github.com/Intervention/image/tree/2.7.2"
+                "issues": "https://github.com/Intervention/gif/issues",
+                "source": "https://github.com/Intervention/gif/tree/5.0.2"
             },
             "funding": [
                 {
@@ -2598,9 +2559,89 @@
                 {
                     "url": "https://github.com/Intervention",
                     "type": "github"
+                },
+                {
+                    "url": "https://ko-fi.com/interventionphp",
+                    "type": "ko_fi"
                 }
             ],
-            "time": "2022-05-21T17:30:32+00:00"
+            "time": "2026-11-15T07:30:24+00:00"
+        },
+        {
+            "name": "intervention/image",
+            "version": "4.4.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Intervention/image.git",
+                "reference": "7d8ef63ee95368f5ca13636b5d32acf4b48ca2db"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Intervention/image/zipball/7d8ef63ee95368f5ca13636b5d32acf4b48ca2db",
+                "reference": "7d8ef63ee95368f5ca13636b5d32acf4b48ca2db",
+                "shasum": ""
+            },
+            "require": {
+                "ext-mbstring": "*",
+                "intervention/gif": "^5",
+                "php": "^8.3"
+            },
+            "require-dev": {
+                "intervention/coding-standard": "^1",
+                "mockery/mockery": "^1.6",
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^12.0",
+                "psr/http-message": "^2"
+            },
+            "suggest": {
+                "ext-exif": "Recommended to be able to read EXIF data properly."
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Intervention\\Image\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Oliver Vogel",
+                    "email": "oliver@intervention.io",
+                    "homepage": "https://intervention.io"
+                }
+            ],
+            "description": "PHP Image Processing",
+            "homepage": "https://image.intervention.io",
+            "keywords": [
+                "gd",
+                "image",
+                "imagick",
+                "resize",
+                "thumbnail",
+                "watermark"
+            ],
+            "support": {
+                "issues": "https://github.com/Intervention/image/issues",
+                "source": "https://github.com/Intervention/image/tree/4.4.2"
+            },
+            "funding": [
+                {
+                    "url": "https://paypal.me/interventionio",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/Intervention",
+                    "type": "github"
+                },
+                {
+                    "url": "https://ko-fi.com/interventionphp",
+                    "type": "ko_fi"
+                }
+            ],
+            "time": "2026-11-25T15:23:13+00:00"
         },
         {
             "name": "knplabs/knp-snappy",
@@ -7152,26 +7193,28 @@
         },
         {
             "name": "spatie/calendar-links",
-            "version": "1.11.1",
+            "version": "2.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/calendar-links.git",
-                "reference": "bf4645d6a2d8eb32248a5b0b7da7976a13e5e2b5"
+                "reference": "b886a3abeca3764f375ef1111087f689d1f48fef"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/calendar-links/zipball/bf4645d6a2d8eb32248a5b0b7da7976a13e5e2b5",
-                "reference": "bf4645d6a2d8eb32248a5b0b7da7976a13e5e2b5",
+                "url": "https://api.github.com/repos/spatie/calendar-links/zipball/b886a3abeca3764f375ef1111087f689d1f48fef",
+                "reference": "b886a3abeca3764f375ef1111087f689d1f48fef",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.1"
+                "php": "^8.3"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.49",
-                "phpunit/phpunit": "^10.5",
-                "spatie/phpunit-snapshot-assertions": "^5.1",
-                "vimeo/psalm": "^5.22"
+                "friendsofphp/php-cs-fixer": "^3.93",
+                "pestphp/pest": "^4.7",
+                "phpunit/phpunit": "^12.5",
+                "psalm/plugin-phpunit": "^0.19.7",
+                "spatie/phpunit-snapshot-assertions": "^5.3",
+                "vimeo/psalm": "^6.15"
             },
             "type": "library",
             "autoload": {
@@ -7195,11 +7238,16 @@
             "homepage": "https://github.com/spatie/calendar-links",
             "keywords": [
                 "calendar-links",
-                "spatie"
+                "google-calendar",
+                "ical",
+                "ics",
+                "outlook",
+                "spatie",
+                "yahoo"
             ],
             "support": {
                 "issues": "https://github.com/spatie/calendar-links/issues",
-                "source": "https://github.com/spatie/calendar-links/tree/1.11.1"
+                "source": "https://github.com/spatie/calendar-links/tree/2.2.0"
             },
             "funding": [
                 {
@@ -7207,7 +7255,7 @@
                     "type": "custom"
                 }
             ],
-            "time": "2025-01-16T16:49:47+00:00"
+            "time": "2026-10-19T17:58:02+00:00"
         },
         {
             "name": "spatie/db-dumper",
@@ -11120,30 +11168,33 @@
         },
         {
             "name": "zanysoft/laravel-zip",
-            "version": "1.0.3",
+            "version": "3.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/zanysoft/laravel-zip.git",
-                "reference": "466663746c92154c48a2d490efc6724f9f6e9652"
+                "reference": "ee2a4f44a0236bab8e223c0eb8c4c8b6c739cb9b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zanysoft/laravel-zip/zipball/466663746c92154c48a2d490efc6724f9f6e9652",
-                "reference": "466663746c92154c48a2d490efc6724f9f6e9652",
+                "url": "https://api.github.com/repos/zanysoft/laravel-zip/zipball/ee2a4f44a0236bab8e223c0eb8c4c8b6c739cb9b",
+                "reference": "ee2a4f44a0236bab8e223c0eb8c4c8b6c739cb9b",
                 "shasum": ""
             },
             "require": {
-                "php": ">=5.6.0"
+                "ext-zip": "*",
+                "illuminate/support": "^10.0|^11.0|^12.0|^13.0",
+                "php": ">=8.1"
             },
             "require-dev": {
-                "phpunit/phpunit": "^4.0|^5.0",
-                "scrutinizer/ocular": "^1.0"
+                "orchestra/testbench": "^8.0|^9.0|^10.0",
+                "phpunit/phpunit": "^10.0|^12.0|^13.0",
+                "scrutinizer/ocular": "^1.9"
             },
             "type": "library",
             "extra": {
                 "laravel": {
                     "aliases": {
-                        "Zip": "ZanySoft\\Zip\\ZipFacade"
+                        "Zip": "ZanySoft\\Zip\\Facades\\Zip"
                     },
                     "providers": [
                         "ZanySoft\\Zip\\ZipServiceProvider"
@@ -11162,13 +11213,17 @@
             "authors": [
                 {
                     "name": "Zany Soft",
-                    "email": "info@zanysoft.co",
-                    "homepage": "http://www.zanysoft.co"
+                    "email": "zanysoft@outlook.com"
                 }
             ],
-            "description": "ZipArchive toolbox",
-            "homepage": "http://www.zanysoft.co",
+            "description": "laravel-zip is the world's leading zip utility for file compression and backup.",
             "keywords": [
+                "backup",
+                "extract",
+                "laravel",
+                "laravel-zip",
+                "laravel8",
+                "laravel9",
                 "merge",
                 "multiple",
                 "unzip",
@@ -11176,10 +11231,11 @@
                 "ziparchive"
             ],
             "support": {
+                "email": "zanysoft@outlook.com",
                 "issues": "https://github.com/zanysoft/laravel-zip/issues",
-                "source": "https://github.com/zanysoft/laravel-zip/tree/1.0.3"
+                "source": "https://github.com/zanysoft/laravel-zip/tree/3.1.0"
             },
-            "time": "2017-10-10T03:22:41+00:00"
+            "time": "2026-03-05T07:27:09+00:00"
         }
     ],
     "packages-dev": [
