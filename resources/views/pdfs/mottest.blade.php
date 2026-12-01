@@ -1,17 +1,43 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <meta charset="utf-8">
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Droidbuilders MOT Info</title>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <title>Droidbuilders MOT Test Sheet</title>
+    <style>
+      body {
+        font-family: Helvetica, Arial, sans-serif;
+        font-size: 12px;
+        color: #212529;
+      }
+      h1 {
+        font-size: 20px;
+        margin-bottom: 12px;
+      }
+      h2 {
+        font-size: 16px;
+        margin-bottom: 8px;
+      }
+      table.table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 16px;
+      }
+      table.table-bordered th,
+      table.table-bordered td {
+        border: 1px solid #dee2e6;
+        padding: 6px 8px;
+        vertical-align: top;
+      }
+      tr.table-danger td {
+        background-color: #f5c6cb;
+        font-weight: bold;
+      }
+    </style>
   </head>
   <body>
     <h1>{{ $club->name }} - MOT Test Sheet</h1>
     <table class="table table-bordered">
-      <tr><td>Name</td><td width=75%></td></tr>
+      <tr><td>Name</td><td width="75%"></td></tr>
       <tr><td>Droid Name</td><td></td></tr>
       <tr><td>Droid Type</td><td></td></tr>
       <tr><td>Build Material</td><td></td></tr>
@@ -35,7 +61,8 @@
             <td>Pass</td>
             <td>N/A</td>
             <td>Fail</td>
-            <td width=50%>Notes</td>
+            <td width="50%">Notes</td>
+        </tr>
             @foreach($lines[$section->id] as $line)
             <tr>
               <td>{{ $line->test_description }}</td>
@@ -45,7 +72,6 @@
               <td></td>
             </tr>
             @endforeach
-        </tr>
         @endforeach
       </tbody>
     </table>

@@ -10,7 +10,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Facades\Response;
 use Illuminate\Validation\Validator;
-use PDF;
+use Barryvdh\DomPDF\Facade\Pdf;
 
 class DroidController extends Controller
 {
@@ -224,7 +224,7 @@ class DroidController extends Controller
     {
         $droid = Droid::find($id);
         $user = User::find($droid->users->first()->id);
-        $pdf = PDF::loadView('droid.info', compact('droid', 'user'));
+        $pdf = Pdf::loadView('droid.info', compact('droid', 'user'));
         $pdf->defaultFont = 'Arial';
         $pdf->setPaper('A4', 'portrait');
 

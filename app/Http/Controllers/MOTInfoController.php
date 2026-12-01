@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use PDF;
+use Barryvdh\DomPDF\Facade\Pdf;
 use App\Club;
 use App\User;
 use Illuminate\Http\Request;
@@ -90,7 +90,7 @@ class MOTInfoController extends Controller
         }
         $club = Club::find($id);
         // share data to view
-        $pdf = PDF::loadView('pdfs.motinfo', compact('sections', 'lines', 'club'));
+        $pdf = Pdf::loadView('pdfs.motinfo', compact('sections', 'lines', 'club'));
 
         // download PDF file with download method
         return $pdf->download('MOT Info.pdf');
@@ -110,7 +110,7 @@ class MOTInfoController extends Controller
         }
         $club = Club::find($id);
         // share data to view
-        $pdf = PDF::loadView('pdfs.mottest', compact('sections', 'lines', 'club'));
+        $pdf = Pdf::loadView('pdfs.mottest', compact('sections', 'lines', 'club'));
 
         // download PDF file with download method
         return $pdf->download('MOT Test.pdf');
