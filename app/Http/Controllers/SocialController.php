@@ -21,6 +21,7 @@ use File;
 use Socialite;
 use App\User;
 use App\Notifications\NewUser;
+use Laravel\Socialite\Two\InvalidStateException;
 
 /**
  * Achievements
@@ -54,8 +55,19 @@ class SocialController extends Controller
      */
     public function callback($provider)
     {
-
-        $getInfo = Socialite::driver($provider)->user();
+        try {
+            $getInfo = Socialite::driver($provider)->user();
+        } catch (InvalidStateException $e) {
+            flash()->addError('Social login session expired or was cancelled. Please try again.');
+            return redirect()->to('/login');
+        } catch (\Throwable $e) {
+            \Log::warning('Socialite callback failed', [
+                'provider' => $provider,
+                'error' => $e->getMessage(),
+            ]);
+            flash()->addError('Social login failed. Please try again.');
+            return redirect()->to('/login');
+        }
 
         if ($getInfo->email == null) {
             flash()->addError('You must have an email registered with the account');
@@ -67,8 +79,8 @@ class SocialController extends Controller
         if ($user->active == "on") {
             try {
                 $login = \Auth::login($user);
-            } catch (Exception $e) {
-                flash()->addError('Login error: ' . $e);
+            } catch (\Throwable $e) {
+                flash()->addError('Login error: ' . $e->getMessage());
             }
         } else {
             flash()->addError('Account inactive');
@@ -95,7 +107,7 @@ class SocialController extends Controller
         if (!$user) {
             $id = User::generateID(60);
             $cal = User::generateID(60);
-            list($forename, $surname) = explode(" ", $getInfo->name);
+            list($forename, $surname) = $this->parseName($getInfo);
             $user = User::create(
                 [
                 'forename'            => $forename,
@@ -127,5 +139,34 @@ class SocialController extends Controller
             ]
         );
         return $user;
+    }
+
+    /**
+     * Parse forename and surname safely from social profile info.
+     *
+     * @param mixed $getInfo Information provided by social provider
+     *
+     * @return array
+     */
+    public function parseName($getInfo): array
+    {
+        $rawName = trim((string) ($getInfo->name ?? ''));
+        if ($rawName === '') {
+            $rawName = trim((string) ($getInfo->nickname ?? ''));
+        }
+        if ($rawName === '' && !empty($getInfo->email)) {
+            $rawName = strstr((string) $getInfo->email, '@', true) ?: (string) $getInfo->email;
+        }
+
+        if ($rawName === '') {
+            return ['', ''];
+        }
+
+        $parts = preg_split('/\s+/', $rawName, 2);
+
+        return [
+            $parts[0] ?? '',
+            $parts[1] ?? '',
+        ];
     }
 }
