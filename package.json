@@ -11,7 +11,7 @@
     },
     "devDependencies": {
         "@fortawesome/fontawesome-free": "^6.1.2",
-        "axios": "^0.32.0",
+        "axios": "^0.34.0",
         "bootstrap": "^4.6.0",
         "cross-env": "^7.0",
         "jquery": "^3.6",
@@ -32,7 +32,7 @@
         "bootstrap-select": "^1.13.18",
         "is-svg": "^6.1.0",
         "laravel-mix": "^6.0.25",
-        "tinymce": "^7.9.3",
+        "tinymce": "^8.9.3",
         "vue-datasource": "^1.0.10",
         "vue-good-table-next": "^0.1.0",
         "vue-google-maps-community-fork": "^0.3.1",
